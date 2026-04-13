@@ -1,6 +1,6 @@
 using LinqKit;
-using MayNghien.Infrastructures.Models.Requests;
-using MayNghien.Infrastructures.Models.Responses;
+using Todo.Infrastructure.Models.Requests;
+using Todo.Infrastructure.Models.Responses;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -13,7 +13,7 @@ using Todo.Models.Entities;
 using Todo.Repositories.Interfaces;
 using Todo.Services.Interfaces;
 using Todo.Services.Mapping;
-using static MayNghien.Infrastructures.Helpers.SearchHelper;
+using static Todo.Infrastructure.Helpers.SearchHelper;
 
 namespace Todo.Services.Implementations
 {

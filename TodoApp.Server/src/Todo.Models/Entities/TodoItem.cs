@@ -1,4 +1,4 @@
-﻿using MayNghien.Infrastructures.Models;
+﻿using Todo.Infrastructure.Models;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;

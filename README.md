@@ -24,7 +24,7 @@ TodoApp_backend_assesment/
         ├── Todo.Models/          # Entity models
         ├── Todo.DTOs/            # Data transfer objects
         ├── Todo.Commons/         # Shared utilities
-        └── MayNghien.Infrastructures/  # Infrastructure library
+        └── Todo.Infrastructure/  # Infrastructure library
 ```
 
 ## Getting Started
