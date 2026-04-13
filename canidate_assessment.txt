@@ -1,0 +1,37 @@
+Take-Home Technical Assessment — Quartz Horizontal Scaling
+
+Background
+
+You've just joined a team that owns a full-stack Todo application. The platform team is running a broader horizontal scaling initiative
+
+Your tech lead has identified the Quartz.NET scheduling subsystem as a blocker for this rollout.
+
+Your task is to review the Quartz-related code and produce a Jira-style implementation ticket that covers what needs to change to make the job scheduling system work correctly in a multi-instance deployment.
+
+You are NOT being asked to review the entire application, stay focused on the Quartz jobs, scheduling subsystem and relevant logic it touches. bring it to as high quality code as possible.
+
+
+Your Task
+
+Produce a Jira-style ticket in markdown that covers:
+
+- A summary of the current state and what specifically breaks under horizontal scaling
+- Prioritized sub-tasks (P0 = blocks scaling, P1 = should ship with, P2 = fast follow) with clear descriptions of what to change and why
+- Acceptance criteria for each sub-task so another engineer could pick it up
+- Any assumptions you made about the deployment target (replicas, orchestration, etc.)
+
+
+Deliverables
+
+1. TICKET.md — Your implementation ticket (place in repo root)
+2. PROMPT_LOG.md — A log of the AI prompts you used during this exercise. For each major prompt include:
+   - The prompt you sent
+   - A explanation on why you chose that prompt / what led you to that prompt
+
+
+Guidelines
+
+- You are encouraged to use any AI assistant you prefer (ChatGPT, Claude, Copilot, etc.)
+- There is no single "right answer" we're evaluating your analytical process
+- Don't just list problems provide solutions, prioritize them and explain the reasoning behind your prioritization
+- Budget approximately 1-2 hours for this exercise
