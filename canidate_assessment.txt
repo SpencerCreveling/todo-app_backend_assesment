@@ -1,37 +1,29 @@
-Take-Home Technical Assessment — Quartz Horizontal Scaling
+Take-Home Technical Assessment
 
-Background
-
-You've just joined a team that owns a full-stack Todo application. The platform team is running a broader horizontal scaling initiative
-
-Your tech lead has identified the Quartz.NET scheduling subsystem as a blocker for this rollout.
-
-Your task is to review the Quartz-related code and produce a Jira-style implementation ticket that covers what needs to change to make the job scheduling system work correctly in a multi-instance deployment.
-
-You are NOT being asked to review the entire application, stay focused on the Quartz jobs, scheduling subsystem and relevant logic it touches. bring it to as high quality code as possible.
-
+- You've just joined the team that owns this application: https://github.com/jin3107/TodoApp_BasicToModern
+- It's a full-stack Todo application currently running in a small internal deployment
+- Leadership has flagged it as a scaling concern usage is growing rapidly and the current architecture won't hold up.
 
 Your Task
 
-Produce a Jira-style ticket in markdown that covers:
+- Review the codebase and produce a Jira-style ticket in markdown for: scaling out quartz jobs horizontally
+- Within the scope of the feature implementation identify issues and improve the quality of design and code as high as practicable.
 
-- A summary of the current state and what specifically breaks under horizontal scaling
-- Prioritized sub-tasks (P0 = blocks scaling, P1 = should ship with, P2 = fast follow) with clear descriptions of what to change and why
-- Acceptance criteria for each sub-task so another engineer could pick it up
-- Any assumptions you made about the deployment target (replicas, orchestration, etc.)
+Your ticket should include:
 
+- A summary of the impact areas, approach and risks
+- Specifics on implementation, choices, assumptions, and why you made them
 
 Deliverables
 
-1. TICKET.md — Your implementation ticket (place in repo root)
-2. PROMPT_LOG.md — A log of the AI prompts you used during this exercise. For each major prompt include:
+1. TICKET.md — Your Jira-style production readiness ticket (place in repo root)
+2. PROMPT_LOG.md — A log of the AI prompts you used during this exercise. For each prompt include:
    - The prompt you sent
-   - A explanation on why you chose that prompt / what led you to that prompt
-
+   - A brief note on why you chose that prompt (what were you trying to learn or verify?)
+3. Description and reasoning behind any manual changes made outside of AI
 
 Guidelines
 
-- You are encouraged to use any AI assistant you prefer (ChatGPT, Claude, Copilot, etc.)
-- There is no single "right answer" we're evaluating your analytical process
-- Don't just list problems provide solutions, prioritize them and explain the reasoning behind your prioritization
-- Budget approximately 1-2 hours for this exercise
+- You are encouraged to use an AI assistant you prefer (ChatGPT, Claude, Copilot, etc.).
+- There is no single "right answer" — we're evaluating your analytical process, not a checklist.
+- This exercise is intended to fall within 2 hours of effort.
